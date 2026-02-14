@@ -34,6 +34,9 @@ def deutsch(oracle: Circuit, shots: int = 100):
 
     if p0 > p1:
         return "Função constante"
+
+    print("Probabilidades:", result.values[0])
+
     return "Função balanceada"
 
 if __name__ == "__main__":
